@@ -1,0 +1,1 @@
+# projeto-resumo-do-lab-Ferramentas-Implanta-o-Azure
